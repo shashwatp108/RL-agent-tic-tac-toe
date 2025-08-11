@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tic-Tac-Toe RL</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Play Tic-Tac-Toe Against an RL Agent</h1>
+    <div id="board" class="board"></div>
+    <div id="status" class="status"></div>
+    <button id="reset-button">New Game</button>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

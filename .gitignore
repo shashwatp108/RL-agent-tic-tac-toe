@@ -1,0 +1,14 @@
+# Ignore the directory containing the trained AI model
+/model_files/
+
+# Ignore Python's cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore environment files (good practice)
+.env
+
+# Ignore Docker-related files
+.dockerignore
